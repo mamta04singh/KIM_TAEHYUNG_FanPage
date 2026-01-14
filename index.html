@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>V | Fan Spotlight</title>
+    <link rel="stylesheet" href="thv.css">
+    
+  </head>
+  <body>
+    <header>
+      <div class="header-inner">
+        <div class="brand">
+          <div class="header-sticker" aria-hidden="true">
+            <img src="./tata-tae-removebg-preview.png" alt="Tata Tae" />
+          </div>
+          <div class="brand-text">
+            <h1 class="brand-title">Monsieur Kim Taehyung</h1>
+            <p class="brand-subtitle">V · Vocalist · Performer · BTS</p>
+          </div>
+        </div>
+        <nav>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#highlights">Highlights</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+    <!-- Cute airplane icon that floats around the page -->
+    <img
+      src="./plane-icon.png"
+      alt="Flying airplane"
+      class="flying-icon"
+      aria-hidden="true"
+    />
+
+    <main id="home">
+      <article class="card hero fade-in" id="about">
+        <div class="kicker">V | BTS</div>
+        <h2>Welcome to My Website</h2>
+        <p>
+          <b>Kim Tae-Hyung</b>, known professionally as <b>V</b>, is a South Korean singer,
+          song-writer, dancer, actor and a member of the boy band BTS. After
+          graduating from Korean Arts High School in 2014, V enrolled in Global
+          Cyber University, graduating in August 2020 with a major in
+          Broadcasting and Entertainment. As of 2021, he is enrolled at Hanyang
+          University, pursuing a Master of Business Administration in
+          Advertisement and Media.
+        </p>
+        <p>
+          Beyond awards and records, V is loved for his warm personality, playful
+          charm and deep connection with ARMY. His soulful baritone, artistic eye
+          for photography and fashion, and his ability to switch from cute to
+          charismatic on stage make him one of the most unique and influential
+          idols of his generation.
+        </p>
+        <div class="facts">
+          <div class="pill">
+            <div class="pill-icon">🎂</div>
+            <div class="pill-text">
+              <div class="pill-label">Born</div>
+              <div class="pill-value">Dec 30, 1995 · Daegu</div>
+            </div>
+          </div>
+          <div class="pill">
+            <div class="pill-icon">📏</div>
+            <div class="pill-text">
+              <div class="pill-label">Height</div>
+              <div class="pill-value">5′ 10½″ (1.79 m)</div>
+            </div>
+          </div>
+          <div class="pill">
+            <div class="pill-icon">✨</div>
+            <div class="pill-text">
+              <div class="pill-label">Nicknames</div>
+              <div class="pill-value">V, Tae, Vante, Idol of Idols</div>
+            </div>
+          </div>
+        </div>
+        <div class="hero-actions">
+          <button class="btn btn-primary" onclick="scrollToSection('highlights')">
+            View Highlights
+          </button>
+          <button class="btn btn-ghost" onclick="scrollToSection('contact')">
+            Subscribe
+          </button>
+        </div>
+      </article>
+
+      <div class="portrait fade-in">
+        <div class="glow"></div>
+        <img src="./011d9f862bfc727cf175172c4958505c.jpg" alt="Kim Taehyung" />
+      </div>
+    </main>
+
+    <section class="section fade-in" id="highlights">
+      <h3>Highlights & Achievements</h3>
+      <div class="timeline">
+        <div class="timeline-item">
+          <strong>Hwagwan Order of Cultural Merit (2018)</strong>
+          <span>Honored by the President of South Korea for spreading Korean culture worldwide.</span>
+        </div>
+        <div class="timeline-item">
+          <strong>Guinness World Records</strong>
+          <span>Fastest artist to reach one and ten million followers on Instagram.</span>
+        </div>
+        <div class="timeline-item">
+          <strong>"Textbook for Idols"</strong>
+          <span>Celebrated for his duality, stage presence, and ability to embody choreography.</span>
+        </div>
+        <div class="timeline-item">
+          <strong>Hidden Trainee to Global Star</strong>
+          <span>Signed as a hidden member at Big Hit to prevent scouting by other labels.</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section fade-in">
+      <h3>Fan-Favorite Quote</h3>
+      <div class="quote-box" id="quoteBox">
+        <div class="quote" id="quoteText">
+          "Purple is the last color of the rainbow. Purple means I will trust and love you for a long time."
+        </div>
+        <div class="source" id="quoteSource">— V (to ARMY)</div>
+      </div>
+    </section>
+
+    <form id="contact" class="fade-in">
+      <label for="email">Subscribe to our Website:</label><br /><br />
+      <input
+        type="email"
+        id="email"
+        name="email"
+        placeholder="Enter your email"
+        required
+      />
+      <button type="submit">Subscribe</button>
+      <div class="message" id="message" aria-live="polite"></div>
+    </form>
+
+    <footer>
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <div class="footer-logo">V</div>
+          <div>
+            <div><strong>V Fan Space</strong> · Inspired by BTS</div>
+            <div style="opacity: 0.8">Made with love for ARMY around the world 💜</div>
+          </div>
+        </div>
+        <div class="footer-links">
+          <a href="#" title="Instagram">IG</a>
+          <a href="#" title="Twitter / X">X</a>
+          <a href="#" title="YouTube">YT</a>
+        </div>
+        <div style="font-size: 12px; opacity: 0.9">
+          &copy; 2025 V Fan Space. All rights reserved.
+        </div>
+      </div>
+    </footer>
+    <button class="top-btn" id="topBtn" aria-label="Back to top">↑ Top</button>
+
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <script src="thv.js"></script>
+    
+  </body>
+</html>
+
